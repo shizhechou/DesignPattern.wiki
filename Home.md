@@ -1,1 +1,5 @@
-Welcome to the DesignPattern wiki!
+Template Pattern:
+
+[[images/TemplatePattern.png]]
+
+[[images/CaffieTemplate.png]]
